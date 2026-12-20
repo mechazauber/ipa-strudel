@@ -28,6 +28,9 @@ stack(
 )
 ```
 
+More verified patterns — words, beats, the `.speed()` playground — in
+[`EXAMPLES.md`](EXAMPLES.md).
+
 ## Naming: symbols vs ASCII names
 
 Strudel's mini-notation parser (what `s("…")` tokens go through) accepts Unicode *letters*
@@ -59,6 +62,7 @@ The full symbol → name mapping is in [`sounds.json`](sounds.json) (`symbol`, `
 | `ATTRIBUTIONS.md` | per-file credits — **required** for the CC BY-SA files |
 | `audition.html` | browser audition table (mp3 streams, filter box, click-to-copy names) |
 | `verify/verify_full.mjs` | headless-Chrome verification (decode ×238, parse, batched+spot playback, CORS) |
+| `EXAMPLES.md` | verified example patterns (load, words, beats, `.speed()` playground) |
 | `verify/verify_github.mjs` | verifies the hosted pack via `samples('github:mechazauber/ipa-strudel')` |
 | `verify/audio_audit.mjs`, `verify/amplitude_audit.mjs` | per-symbol parse/play audit + amplitude audit |
 | `_meta/` | build provenance (extraction records, job list) |
