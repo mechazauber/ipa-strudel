@@ -1,0 +1,1430 @@
+[
+ {
+  "name": "ɹ",
+  "sym": "ɹ",
+  "peak": 0.3054,
+  "dur": 1.95
+ },
+ {
+  "name": "tsʼ",
+  "sym": "tsʼ",
+  "peak": 0.3859,
+  "dur": 2.86
+ },
+ {
+  "name": "sʼ",
+  "sym": "sʼ",
+  "peak": 0.1977,
+  "dur": 1.89
+ },
+ {
+  "name": "tʼ",
+  "sym": "tʼ",
+  "peak": 0.4257,
+  "dur": 1.79
+ },
+ {
+  "name": "l",
+  "sym": "l",
+  "peak": 0.2788,
+  "dur": 2.15
+ },
+ {
+  "name": "kǁ",
+  "sym": "kǁ",
+  "peak": 0.7189,
+  "dur": 1.79
+ },
+ {
+  "name": "tɬʼ",
+  "sym": "tɬʼ",
+  "peak": 1.0051,
+  "dur": 2.9
+ },
+ {
+  "name": "ɬʼ",
+  "sym": "ɬʼ",
+  "peak": 0.7708,
+  "dur": 2.81
+ },
+ {
+  "name": "n",
+  "sym": "n",
+  "peak": 0.3074,
+  "dur": 2.29
+ },
+ {
+  "name": "ɾ",
+  "sym": "ɾ",
+  "peak": 0.3048,
+  "dur": 2.07
+ },
+ {
+  "name": "r",
+  "sym": "r",
+  "peak": 0.3519,
+  "dur": 1.93
+ },
+ {
+  "name": "ɕʼ",
+  "sym": "ɕʼ",
+  "peak": 0.5479,
+  "dur": 0.75
+ },
+ {
+  "name": "bilabial-approximant",
+  "sym": "β̞",
+  "peak": 0.3925,
+  "dur": 2.43
+ },
+ {
+  "name": "ɸʼ",
+  "sym": "ɸʼ",
+  "peak": 0.2444,
+  "dur": 2.95
+ },
+ {
+  "name": "pʼ",
+  "sym": "pʼ",
+  "peak": 0.7574,
+  "dur": 1.96
+ },
+ {
+  "name": "m",
+  "sym": "m",
+  "peak": 0.3013,
+  "dur": 2.01
+ },
+ {
+  "name": "ʙ",
+  "sym": "ʙ",
+  "peak": 0.302,
+  "dur": 1.87
+ },
+ {
+  "name": "kʘ",
+  "sym": "kʘ",
+  "peak": 0.4104,
+  "dur": 0.58
+ },
+ {
+  "name": "creaky-voiced-glottal-approximant",
+  "sym": "˷",
+  "peak": 0.9086,
+  "dur": 2.73
+ },
+ {
+  "name": "kǀ",
+  "sym": "kǀ",
+  "peak": 0.333,
+  "dur": 2.19
+ },
+ {
+  "name": "tθʼ",
+  "sym": "tθʼ",
+  "peak": 0.3187,
+  "dur": 2.72
+ },
+ {
+  "name": "θʼ",
+  "sym": "θʼ",
+  "peak": 0.1534,
+  "dur": 2.58
+ },
+ {
+  "name": "epiglottal-flap",
+  "sym": "ʡ̆",
+  "peak": 0.6144,
+  "dur": 2.4
+ },
+ {
+  "name": "ʡ",
+  "sym": "ʡ",
+  "peak": 0.4988,
+  "dur": 2.53
+ },
+ {
+  "name": "ʔ",
+  "sym": "ʔ",
+  "peak": 0.3606,
+  "dur": 1.99
+ },
+ {
+  "name": "ɥ",
+  "sym": "ɥ",
+  "peak": 0.8827,
+  "dur": 1.69
+ },
+ {
+  "name": "ŋm",
+  "sym": "ŋm",
+  "peak": 0.7214,
+  "dur": 1.95
+ },
+ {
+  "name": "ʋ",
+  "sym": "ʋ",
+  "peak": 0.4197,
+  "dur": 2.23
+ },
+ {
+  "name": "fʼ",
+  "sym": "fʼ",
+  "peak": 0.8999,
+  "dur": 2.79
+ },
+ {
+  "name": "ⱱ",
+  "sym": "ⱱ",
+  "peak": 0.2721,
+  "dur": 1.65
+ },
+ {
+  "name": "ɱ",
+  "sym": "ɱ",
+  "peak": 0.3293,
+  "dur": 2.15
+ },
+ {
+  "name": "linguolabial-nasal",
+  "sym": "n̼",
+  "peak": 0.1317,
+  "dur": 2.46
+ },
+ {
+  "name": "j",
+  "sym": "j",
+  "peak": 0.3151,
+  "dur": 2.09
+ },
+ {
+  "name": "cʼ",
+  "sym": "cʼ",
+  "peak": 0.3263,
+  "dur": 1.91
+ },
+ {
+  "name": "ʎ",
+  "sym": "ʎ",
+  "peak": 0.8338,
+  "dur": 3.59
+ },
+ {
+  "name": "palatal-lateral-ejective-affricate",
+  "sym": "c𝼆ʼ",
+  "peak": 0.7115,
+  "dur": 2.46
+ },
+ {
+  "name": "ɲ",
+  "sym": "ɲ",
+  "peak": 0.3451,
+  "dur": 2.07
+ },
+ {
+  "name": "tʃʼ",
+  "sym": "tʃʼ",
+  "peak": 1.0317,
+  "dur": 2.86
+ },
+ {
+  "name": "ʃʼ",
+  "sym": "ʃʼ",
+  "peak": 0.3065,
+  "dur": 2.52
+ },
+ {
+  "name": "kǂ",
+  "sym": "kǂ",
+  "peak": 0.3086,
+  "dur": 1.76
+ },
+ {
+  "name": "postalveolar-approximant",
+  "sym": "ɹ̠",
+  "peak": 0.4182,
+  "dur": 2.16
+ },
+ {
+  "name": "kǃ",
+  "sym": "kǃ",
+  "peak": 0.6131,
+  "dur": 1.62
+ },
+ {
+  "name": "retrflx-click",
+  "sym": "k𝼊",
+  "peak": 0.8434,
+  "dur": 2.18
+ },
+ {
+  "name": "ɻ",
+  "sym": "ɻ",
+  "peak": 0.4997,
+  "dur": 2.23
+ },
+ {
+  "name": "ʈʼ",
+  "sym": "ʈʼ",
+  "peak": 0.8217,
+  "dur": 2.26
+ },
+ {
+  "name": "tʂʼ",
+  "sym": "tʂʼ",
+  "peak": 0.9979,
+  "dur": 2.54
+ },
+ {
+  "name": "ʂʼ",
+  "sym": "ʂʼ",
+  "peak": 0.634,
+  "dur": 2.58
+ },
+ {
+  "name": "ɽ",
+  "sym": "ɽ",
+  "peak": 0.4059,
+  "dur": 1.79
+ },
+ {
+  "name": "ɭ",
+  "sym": "ɭ",
+  "peak": 0.4079,
+  "dur": 2.2
+ },
+ {
+  "name": "ɳ",
+  "sym": "ɳ",
+  "peak": 0.3893,
+  "dur": 2.18
+ },
+ {
+  "name": "qχʼ",
+  "sym": "qχʼ",
+  "peak": 0.9965,
+  "dur": 2.44
+ },
+ {
+  "name": "χʼ",
+  "sym": "χʼ",
+  "peak": 0.4342,
+  "dur": 2.75
+ },
+ {
+  "name": "qʼ",
+  "sym": "qʼ",
+  "peak": 0.4206,
+  "dur": 1.99
+ },
+ {
+  "name": "uvular-lateral-approximant",
+  "sym": "ʟ̠",
+  "peak": 0.5702,
+  "dur": 2.63
+ },
+ {
+  "name": "ɴ",
+  "sym": "ɴ",
+  "peak": 0.3776,
+  "dur": 2.02
+ },
+ {
+  "name": "ʀ",
+  "sym": "ʀ",
+  "peak": 0.3018,
+  "dur": 2.1
+ },
+ {
+  "name": "kxʼ",
+  "sym": "kxʼ",
+  "peak": 0.5707,
+  "dur": 2.65
+ },
+ {
+  "name": "xʼ",
+  "sym": "xʼ",
+  "peak": 0.9877,
+  "dur": 2.31
+ },
+ {
+  "name": "kʼ",
+  "sym": "kʼ",
+  "peak": 0.4476,
+  "dur": 1.86
+ },
+ {
+  "name": "ʟ",
+  "sym": "ʟ",
+  "peak": 0.4493,
+  "dur": 2.22
+ },
+ {
+  "name": "velar-lateral-ejective-affricate",
+  "sym": "k𝼄ʼ",
+  "peak": 0.8822,
+  "dur": 2.49
+ },
+ {
+  "name": "ŋ",
+  "sym": "ŋ",
+  "peak": 0.2297,
+  "dur": 1.93
+ },
+ {
+  "name": "ɫ",
+  "sym": "ɫ",
+  "peak": 0.3956,
+  "dur": 2.13
+ },
+ {
+  "name": "ɡɓ",
+  "sym": "ɡɓ",
+  "peak": 0.2405,
+  "dur": 2.18
+ },
+ {
+  "name": "ᶑ",
+  "sym": "ᶑ",
+  "peak": 0.9019,
+  "dur": 2.03
+ },
+ {
+  "name": "voiced-dental-nasal",
+  "sym": "n̪",
+  "peak": 0.2545,
+  "dur": 3.36
+ },
+ {
+  "name": "ɗ",
+  "sym": "ɗ",
+  "peak": 0.6547,
+  "dur": 1.63
+ },
+ {
+  "name": "dɮ",
+  "sym": "dɮ",
+  "peak": 0.6294,
+  "dur": 2.4
+ },
+ {
+  "name": "ɺ",
+  "sym": "ɺ",
+  "peak": 0.3949,
+  "dur": 1.56
+ },
+ {
+  "name": "ɮ",
+  "sym": "ɮ",
+  "peak": 0.5469,
+  "dur": 1.65
+ },
+ {
+  "name": "d",
+  "sym": "d",
+  "peak": 0.441,
+  "dur": 1.93
+ },
+ {
+  "name": "z",
+  "sym": "z",
+  "peak": 0.2871,
+  "dur": 2.17
+ },
+ {
+  "name": "dz",
+  "sym": "dz",
+  "peak": 0.3163,
+  "dur": 2.29
+ },
+ {
+  "name": "dʑ",
+  "sym": "dʑ",
+  "peak": 0.3864,
+  "dur": 1.59
+ },
+ {
+  "name": "ʑ",
+  "sym": "ʑ",
+  "peak": 0.3986,
+  "dur": 2.29
+ },
+ {
+  "name": "bβ",
+  "sym": "bβ",
+  "peak": 1.0015,
+  "dur": 3.73
+ },
+ {
+  "name": "voiced-bilabial-flap",
+  "sym": "ⱱ̟",
+  "peak": 0.4122,
+  "dur": 1.74
+ },
+ {
+  "name": "β",
+  "sym": "β",
+  "peak": 0.3943,
+  "dur": 2.22
+ },
+ {
+  "name": "ɓ",
+  "sym": "ɓ",
+  "peak": 0.4981,
+  "dur": 1.46
+ },
+ {
+  "name": "b",
+  "sym": "b",
+  "peak": 0.5022,
+  "dur": 2.06
+ },
+ {
+  "name": "ð",
+  "sym": "ð",
+  "peak": 0.3916,
+  "dur": 2.38
+ },
+ {
+  "name": "voiced-dental-lateral-approximant",
+  "sym": "l̪",
+  "peak": 0.083,
+  "dur": 2.76
+ },
+ {
+  "name": "voiced-dental-non-sibilant-affricate",
+  "sym": "d̪ð",
+  "peak": 0.327,
+  "dur": 2.06
+ },
+ {
+  "name": "voiced-dental-sibilant-affricate",
+  "sym": "d̪z̪",
+  "peak": 0.1601,
+  "dur": 1.88
+ },
+ {
+  "name": "voiced-dental-stop",
+  "sym": "d̪",
+  "peak": 0.4876,
+  "dur": 1.83
+ },
+ {
+  "name": "ʡʢ",
+  "sym": "ʡʢ",
+  "peak": 1.0126,
+  "dur": 2.23
+ },
+ {
+  "name": "ʢ",
+  "sym": "ʢ",
+  "peak": 0.3127,
+  "dur": 2.55
+ },
+ {
+  "name": "ɦ",
+  "sym": "ɦ",
+  "peak": 0.2976,
+  "dur": 2.32
+ },
+ {
+  "name": "ɡb",
+  "sym": "ɡb",
+  "peak": 0.2969,
+  "dur": 1.96
+ },
+ {
+  "name": "v",
+  "sym": "v",
+  "peak": 0.6698,
+  "dur": 1.71
+ },
+ {
+  "name": "w",
+  "sym": "w",
+  "peak": 0.6035,
+  "dur": 1.8
+ },
+ {
+  "name": "voiced-labiodental-affricate",
+  "sym": "b̪v",
+  "peak": 0.8458,
+  "dur": 3.6
+ },
+ {
+  "name": "voiced-labiodental-plosive",
+  "sym": "b̪",
+  "peak": 0.8334,
+  "dur": 2.44
+ },
+ {
+  "name": "voiced-linguolabial-fricative",
+  "sym": "ð̼",
+  "peak": 0.4046,
+  "dur": 2.94
+ },
+ {
+  "name": "voiced-linguolabial-stop",
+  "sym": "d̼",
+  "peak": 1.0009,
+  "dur": 2.07
+ },
+ {
+  "name": "ɟʝ",
+  "sym": "ɟʝ",
+  "peak": 0.267,
+  "dur": 2.72
+ },
+ {
+  "name": "ʝ",
+  "sym": "ʝ",
+  "peak": 0.451,
+  "dur": 2.2
+ },
+ {
+  "name": "ʄ",
+  "sym": "ʄ",
+  "peak": 0.5042,
+  "dur": 1.71
+ },
+ {
+  "name": "voiced-palatal-lateral-affricate",
+  "sym": "ɟʎ̝",
+  "peak": 0.3751,
+  "dur": 2.86
+ },
+ {
+  "name": "voiced-palatal-lateral-flap",
+  "sym": "ʎ̆",
+  "peak": 0.3735,
+  "dur": 2.28
+ },
+ {
+  "name": "ɟ",
+  "sym": "ɟ",
+  "peak": 0.5901,
+  "dur": 1.96
+ },
+ {
+  "name": "voiced-palato-alveolar-affricate",
+  "sym": "d̠ʒ",
+  "peak": 0.3957,
+  "dur": 1.32
+ },
+ {
+  "name": "ʒ",
+  "sym": "ʒ",
+  "peak": 0.8288,
+  "dur": 2.57
+ },
+ {
+  "name": "ʕ",
+  "sym": "ʕ",
+  "peak": 0.4605,
+  "dur": 1.86
+ },
+ {
+  "name": "voiced-postalveolar-lateral-approximant",
+  "sym": "l̠",
+  "peak": 0.0803,
+  "dur": 2.55
+ },
+ {
+  "name": "voiced-postalveolar-nasal",
+  "sym": "n̠",
+  "peak": 0.1263,
+  "dur": 2.28
+ },
+ {
+  "name": "voiced-postalveolar-non-sibilant-affricate",
+  "sym": "d̠ɹ̠˔",
+  "peak": 0.4861,
+  "dur": 1.95
+ },
+ {
+  "name": "voiced-postalveolar-non-sibilant-fricative",
+  "sym": "ɹ̠˔",
+  "peak": 0.298,
+  "dur": 2.27
+ },
+ {
+  "name": "voiced-postalveolar-trill",
+  "sym": "r̠",
+  "peak": 0.1423,
+  "dur": 3.11
+ },
+ {
+  "name": "dʐ",
+  "sym": "dʐ",
+  "peak": 0.5846,
+  "dur": 1.65
+ },
+ {
+  "name": "voiced-retroflex-lateral-affricate",
+  "sym": "d𝼅",
+  "peak": 0.0498,
+  "dur": 2.65
+ },
+ {
+  "name": "voiced-retroflex-lateral-flap",
+  "sym": "𝼈",
+  "peak": 0.2461,
+  "dur": 1.73
+ },
+ {
+  "name": "voiced-retroflex-lateral-fricative",
+  "sym": "𝼅",
+  "peak": 0.1076,
+  "dur": 1.98
+ },
+ {
+  "name": "voiced-retroflex-non-sibilant-fricative",
+  "sym": "ɻ˔",
+  "peak": 0.5693,
+  "dur": 3.14
+ },
+ {
+  "name": "ʐ",
+  "sym": "ʐ",
+  "peak": 0.5556,
+  "dur": 2.53
+ },
+ {
+  "name": "ɖ",
+  "sym": "ɖ",
+  "peak": 0.5409,
+  "dur": 1.96
+ },
+ {
+  "name": "ɽr",
+  "sym": "ɽr",
+  "peak": 0.1235,
+  "dur": 3.6
+ },
+ {
+  "name": "ɢʁ",
+  "sym": "ɢʁ",
+  "peak": 0.1851,
+  "dur": 1.81
+ },
+ {
+  "name": "ʁ",
+  "sym": "ʁ",
+  "peak": 0.3293,
+  "dur": 2.14
+ },
+ {
+  "name": "ʛ",
+  "sym": "ʛ",
+  "peak": 0.5504,
+  "dur": 1.7
+ },
+ {
+  "name": "ɢ",
+  "sym": "ɢ",
+  "peak": 0.585,
+  "dur": 1.82
+ },
+ {
+  "name": "voiced-uvular-tap",
+  "sym": "ɢ̆",
+  "peak": 0.4618,
+  "dur": 1.68
+ },
+ {
+  "name": "ɡɣ",
+  "sym": "ɡɣ",
+  "peak": 0.2974,
+  "dur": 2.45
+ },
+ {
+  "name": "ɰ",
+  "sym": "ɰ",
+  "peak": 0.3544,
+  "dur": 2.02
+ },
+ {
+  "name": "ɣ",
+  "sym": "ɣ",
+  "peak": 0.347,
+  "dur": 2.11
+ },
+ {
+  "name": "ɠ",
+  "sym": "ɠ",
+  "peak": 0.5953,
+  "dur": 1.62
+ },
+ {
+  "name": "voiced-velar-lateral-affricate",
+  "sym": "ɡʟ̝",
+  "peak": 0.4514,
+  "dur": 2.51
+ },
+ {
+  "name": "voiced-velar-lateral-fricative",
+  "sym": "ʟ̝",
+  "peak": 0.0959,
+  "dur": 2.6
+ },
+ {
+  "name": "ɡ",
+  "sym": "ɡ",
+  "peak": 0.4253,
+  "dur": 1.89
+ },
+ {
+  "name": "voiceless-alveolar-implosive",
+  "sym": "ɗ̥",
+  "peak": 0.2251,
+  "dur": 1.73
+ },
+ {
+  "name": "voiceless-bilabial-implosive",
+  "sym": "ɓ̥",
+  "peak": 0.4522,
+  "dur": 2.15
+ },
+ {
+  "name": "voiceless-labial-velar-implosive",
+  "sym": "kɓ̥",
+  "peak": 0.2905,
+  "dur": 1.9
+ },
+ {
+  "name": "voiceless-retroflex-implosive",
+  "sym": "ᶑ̥",
+  "peak": 0.623,
+  "dur": 2.47
+ },
+ {
+  "name": "voiceless-uvular-implosive",
+  "sym": "ʛ̥",
+  "peak": 0.5404,
+  "dur": 2.37
+ },
+ {
+  "name": "voiceless-velar-implosive",
+  "sym": "ɠ̊",
+  "peak": 0.3753,
+  "dur": 2.28
+ },
+ {
+  "name": "voiceless-alveolar-nasal",
+  "sym": "n̥",
+  "peak": 0.6036,
+  "dur": 4.44
+ },
+ {
+  "name": "voiceless-bilabial-nasal",
+  "sym": "m̥",
+  "peak": 0.9667,
+  "dur": 4.34
+ },
+ {
+  "name": "tɬ",
+  "sym": "tɬ",
+  "peak": 1.0046,
+  "dur": 2.45
+ },
+ {
+  "name": "voiceless-alveolar-lateral-approximant",
+  "sym": "l̥",
+  "peak": 0.088,
+  "dur": 2.81
+ },
+ {
+  "name": "voiceless-alveolar-lateral-flap",
+  "sym": "ɺ̥",
+  "peak": 0.7642,
+  "dur": 2.22
+ },
+ {
+  "name": "ɬ",
+  "sym": "ɬ",
+  "peak": 0.4543,
+  "dur": 1.8
+ },
+ {
+  "name": "t",
+  "sym": "t",
+  "peak": 0.4315,
+  "dur": 1.93
+ },
+ {
+  "name": "s",
+  "sym": "s",
+  "peak": 0.7823,
+  "dur": 2.59
+ },
+ {
+  "name": "ts",
+  "sym": "ts",
+  "peak": 0.2324,
+  "dur": 0.66
+ },
+ {
+  "name": "voiceless-alveolar-tap",
+  "sym": "ɾ̥",
+  "peak": 1.0001,
+  "dur": 3.43
+ },
+ {
+  "name": "voiceless-alveolar-trill",
+  "sym": "r̥",
+  "peak": 0.8398,
+  "dur": 2.52
+ },
+ {
+  "name": "tɕ",
+  "sym": "tɕ",
+  "peak": 0.9536,
+  "dur": 1.44
+ },
+ {
+  "name": "ɕ",
+  "sym": "ɕ",
+  "peak": 0.4597,
+  "dur": 2.25
+ },
+ {
+  "name": "pɸ",
+  "sym": "pɸ",
+  "peak": 0.1645,
+  "dur": 2.35
+ },
+ {
+  "name": "ɸ",
+  "sym": "ɸ",
+  "peak": 0.276,
+  "dur": 2.29
+ },
+ {
+  "name": "p",
+  "sym": "p",
+  "peak": 0.3768,
+  "dur": 1.52
+ },
+ {
+  "name": "voiceless-bilabial-trill-with-aspiration",
+  "sym": "ʙ̥",
+  "peak": 0.1646,
+  "dur": 3.13
+ },
+ {
+  "name": "θ",
+  "sym": "θ",
+  "peak": 0.378,
+  "dur": 2.28
+ },
+ {
+  "name": "voiceless-dental-non-sibilant-affricate",
+  "sym": "t̪θ",
+  "peak": 0.8813,
+  "dur": 2.71
+ },
+ {
+  "name": "voiceless-dental-sibilant-affricate",
+  "sym": "t̪s̪",
+  "peak": 0.1531,
+  "dur": 1.7
+ },
+ {
+  "name": "voiceless-dental-sibilant-fricative",
+  "sym": "s̪",
+  "peak": 0.8245,
+  "dur": 3.05
+ },
+ {
+  "name": "voiceless-dental-stop",
+  "sym": "t̪",
+  "peak": 0.3654,
+  "dur": 1.86
+ },
+ {
+  "name": "ɧ",
+  "sym": "ɧ",
+  "peak": 0.5915,
+  "dur": 2.38
+ },
+ {
+  "name": "ʡʜ",
+  "sym": "ʡʜ",
+  "peak": 1.0057,
+  "dur": 2.75
+ },
+ {
+  "name": "ʜ",
+  "sym": "ʜ",
+  "peak": 0.7097,
+  "dur": 3.38
+ },
+ {
+  "name": "ʔh",
+  "sym": "ʔh",
+  "peak": 0.197,
+  "dur": 1.68
+ },
+ {
+  "name": "h",
+  "sym": "h",
+  "peak": 0.5117,
+  "dur": 2.18
+ },
+ {
+  "name": "tp",
+  "sym": "tp",
+  "peak": 0.2146,
+  "dur": 2.99
+ },
+ {
+  "name": "kp",
+  "sym": "kp",
+  "peak": 0.7525,
+  "dur": 1.94
+ },
+ {
+  "name": "qp",
+  "sym": "qp",
+  "peak": 0.109,
+  "dur": 1.64
+ },
+ {
+  "name": "f",
+  "sym": "f",
+  "peak": 0.7337,
+  "dur": 1.88
+ },
+ {
+  "name": "ʍ",
+  "sym": "ʍ",
+  "peak": 0.3087,
+  "dur": 2.06
+ },
+ {
+  "name": "voiceless-labiodental-affricate",
+  "sym": "p̪f",
+  "peak": 1.0043,
+  "dur": 2.79
+ },
+ {
+  "name": "voiceless-labiodental-nasal",
+  "sym": "ɱ̊",
+  "peak": 0.8696,
+  "dur": 3.39
+ },
+ {
+  "name": "voiceless-labiodental-plosive",
+  "sym": "p̪",
+  "peak": 0.9091,
+  "dur": 1.81
+ },
+ {
+  "name": "voiceless-linguolabial-fricative",
+  "sym": "θ̼",
+  "peak": 0.2612,
+  "dur": 2.44
+ },
+ {
+  "name": "voiceless-linguolabial-stop",
+  "sym": "t̼",
+  "peak": 0.9393,
+  "dur": 1.89
+ },
+ {
+  "name": "cç",
+  "sym": "cç",
+  "peak": 0.3171,
+  "dur": 2.41
+ },
+ {
+  "name": "ç",
+  "sym": "ç",
+  "peak": 0.7109,
+  "dur": 2.69
+ },
+ {
+  "name": "voiceless-palatal-implosive",
+  "sym": "ʄ̥",
+  "peak": 0.6396,
+  "dur": 2.71
+ },
+ {
+  "name": "voiceless-palatal-lateral-affricate",
+  "sym": "c𝼆",
+  "peak": 0.3567,
+  "dur": 2.5
+ },
+ {
+  "name": "voiceless-palatal-lateral-fricative",
+  "sym": "𝼆",
+  "peak": 0.8518,
+  "dur": 1.73
+ },
+ {
+  "name": "voiceless-palatal-nasal",
+  "sym": "ɲ̊",
+  "peak": 0.1581,
+  "dur": 1.44
+ },
+ {
+  "name": "c",
+  "sym": "c",
+  "peak": 0.5664,
+  "dur": 1.8
+ },
+ {
+  "name": "voiceless-palato-alveolar-affricate",
+  "sym": "t̠ʃ",
+  "peak": 0.8138,
+  "dur": 2.07
+ },
+ {
+  "name": "ʃ",
+  "sym": "ʃ",
+  "peak": 0.6068,
+  "dur": 2.43
+ },
+ {
+  "name": "ħ",
+  "sym": "ħ",
+  "peak": 0.5799,
+  "dur": 2.31
+ },
+ {
+  "name": "voiceless-postalveolar-non-sibilant-affricate",
+  "sym": "t̠ɹ̠̊˔",
+  "peak": 0.3293,
+  "dur": 2.28
+ },
+ {
+  "name": "voiceless-postalveolar-non-sibilant-fricative",
+  "sym": "ɹ̠̊˔",
+  "peak": 0.2866,
+  "dur": 2.14
+ },
+ {
+  "name": "tʂ",
+  "sym": "tʂ",
+  "peak": 0.9327,
+  "dur": 1.45
+ },
+ {
+  "name": "tꞎ",
+  "sym": "tꞎ",
+  "peak": 0.1589,
+  "dur": 3.74
+ },
+ {
+  "name": "voiceless-retroflex-lateral-flap",
+  "sym": "𝼈̊",
+  "peak": 0.2447,
+  "dur": 2.46
+ },
+ {
+  "name": "ꞎ",
+  "sym": "ꞎ",
+  "peak": 0.6583,
+  "dur": 1.9
+ },
+ {
+  "name": "voiceless-retroflex-nasal",
+  "sym": "ɳ̊",
+  "peak": 0.8806,
+  "dur": 2.7
+ },
+ {
+  "name": "voiceless-retroflex-non-sibilant-fricative",
+  "sym": "ɻ̊˔",
+  "peak": 0.2069,
+  "dur": 1.35
+ },
+ {
+  "name": "ʂ",
+  "sym": "ʂ",
+  "peak": 0.6694,
+  "dur": 2.35
+ },
+ {
+  "name": "ʈ",
+  "sym": "ʈ",
+  "peak": 0.5044,
+  "dur": 1.74
+ },
+ {
+  "name": "voiceless-retroflex-trill",
+  "sym": "ɽ̊r̥",
+  "peak": 0.0542,
+  "dur": 1
+ },
+ {
+  "name": "qχ",
+  "sym": "qχ",
+  "peak": 0.3213,
+  "dur": 1.83
+ },
+ {
+  "name": "χ",
+  "sym": "χ",
+  "peak": 0.41,
+  "dur": 2.09
+ },
+ {
+  "name": "voiceless-uvular-nasal",
+  "sym": "ɴ̥",
+  "peak": 0.464,
+  "dur": 2.34
+ },
+ {
+  "name": "q",
+  "sym": "q",
+  "peak": 0.4589,
+  "dur": 1.88
+ },
+ {
+  "name": "voiceless-uvular-trill",
+  "sym": "ʀ̥",
+  "peak": 0.8152,
+  "dur": 2.95
+ },
+ {
+  "name": "kx",
+  "sym": "kx",
+  "peak": 0.1892,
+  "dur": 2.64
+ },
+ {
+  "name": "x",
+  "sym": "x",
+  "peak": 0.288,
+  "dur": 2.1
+ },
+ {
+  "name": "voiceless-velar-lateral-affricate",
+  "sym": "k𝼄",
+  "peak": 0.3917,
+  "dur": 2.85
+ },
+ {
+  "name": "voiceless-velar-lateral-fricative",
+  "sym": "𝼄",
+  "peak": 0.0865,
+  "dur": 2.8
+ },
+ {
+  "name": "voiceless-velar-nasal",
+  "sym": "ŋ̊",
+  "peak": 0.9405,
+  "dur": 3.29
+ },
+ {
+  "name": "k",
+  "sym": "k",
+  "peak": 0.6044,
+  "dur": 1.98
+ },
+ {
+  "name": "voiced-palatal-lateral-fricative",
+  "sym": "ʎ̝",
+  "peak": 0.2407,
+  "dur": 3.48
+ },
+ {
+  "name": "o",
+  "sym": "o",
+  "peak": 0.7036,
+  "dur": 0.58
+ },
+ {
+  "name": "ɤ",
+  "sym": "ɤ",
+  "peak": 0.6963,
+  "dur": 0.78
+ },
+ {
+  "name": "ɵ",
+  "sym": "ɵ",
+  "peak": 0.7064,
+  "dur": 0.59
+ },
+ {
+  "name": "ɘ",
+  "sym": "ɘ",
+  "peak": 0.6812,
+  "dur": 0.59
+ },
+ {
+  "name": "ø",
+  "sym": "ø",
+  "peak": 0.6833,
+  "dur": 0.66
+ },
+ {
+  "name": "e",
+  "sym": "e",
+  "peak": 0.7084,
+  "dur": 0.72
+ },
+ {
+  "name": "u",
+  "sym": "u",
+  "peak": 0.7,
+  "dur": 0.67
+ },
+ {
+  "name": "ɯ",
+  "sym": "ɯ",
+  "peak": 0.6707,
+  "dur": 0.56
+ },
+ {
+  "name": "ʉ",
+  "sym": "ʉ",
+  "peak": 0.707,
+  "dur": 0.79
+ },
+ {
+  "name": "ɨ",
+  "sym": "ɨ",
+  "peak": 0.7115,
+  "dur": 0.55
+ },
+ {
+  "name": "y",
+  "sym": "y",
+  "peak": 0.6938,
+  "dur": 0.65
+ },
+ {
+  "name": "i",
+  "sym": "i",
+  "peak": 0.5101,
+  "dur": 0.6
+ },
+ {
+  "name": "ə",
+  "sym": "ə",
+  "peak": 0.6513,
+  "dur": 0.6
+ },
+ {
+  "name": "mid-back-rounded-vowel",
+  "sym": "o̞",
+  "peak": 0.5611,
+  "dur": 1.34
+ },
+ {
+  "name": "mid-front-rounded-vowel",
+  "sym": "ø̞",
+  "peak": 0.3406,
+  "dur": 0.7
+ },
+ {
+  "name": "mid-front-unrounded-vowel",
+  "sym": "e̞",
+  "peak": 0.6744,
+  "dur": 1.29
+ },
+ {
+  "name": "ʊ",
+  "sym": "ʊ",
+  "peak": 0.6991,
+  "dur": 0.61
+ },
+ {
+  "name": "ʏ",
+  "sym": "ʏ",
+  "peak": 0.6941,
+  "dur": 0.62
+ },
+ {
+  "name": "ɪ",
+  "sym": "ɪ",
+  "peak": 0.66,
+  "dur": 0.57
+ },
+ {
+  "name": "ɐ",
+  "sym": "ɐ",
+  "peak": 0.6964,
+  "dur": 0.54
+ },
+ {
+  "name": "æ",
+  "sym": "æ",
+  "peak": 0.5482,
+  "dur": 0.71
+ },
+ {
+  "name": "ɞ",
+  "sym": "ɞ",
+  "peak": 0.3132,
+  "dur": 1.19
+ },
+ {
+  "name": "ɜ",
+  "sym": "ɜ",
+  "peak": 0.7216,
+  "dur": 0.57
+ },
+ {
+  "name": "œ",
+  "sym": "œ",
+  "peak": 0.8509,
+  "dur": 0.72
+ },
+ {
+  "name": "ɛ",
+  "sym": "ɛ",
+  "peak": 0.6977,
+  "dur": 0.66
+ },
+ {
+  "name": "ɑ",
+  "sym": "ɑ",
+  "peak": 0.6755,
+  "dur": 0.59
+ },
+ {
+  "name": "ä",
+  "sym": "ä",
+  "peak": 0.8757,
+  "dur": 1.07
+ },
+ {
+  "name": "ɶ",
+  "sym": "ɶ",
+  "peak": 0.711,
+  "dur": 0.6
+ },
+ {
+  "name": "ɔ",
+  "sym": "ɔ",
+  "peak": 0.6382,
+  "dur": 0.76
+ },
+ {
+  "name": "ʌ",
+  "sym": "ʌ",
+  "peak": 0.6052,
+  "dur": 0.74
+ },
+ {
+  "name": "ɒ",
+  "sym": "ɒ",
+  "peak": 0.8887,
+  "dur": 0.7
+ },
+ {
+  "name": "a",
+  "sym": "a",
+  "peak": 0.6453,
+  "dur": 0.67
+ },
+ {
+  "name": "mid-back-unrounded",
+  "sym": "ɤ̞",
+  "peak": 0.7103,
+  "dur": 4.49
+ }
+]

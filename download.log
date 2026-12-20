@@ -1,0 +1,276 @@
+=== download start: 238 jobs ===
+[4/238] OK voiceless-a-stop.ogg (22117b)
+[6/238] OK voiceless-click.ogg (22445b)
+[7/238] OK voiceless-a-lateral-affricate.ogg (129208b)
+[8/238] OK voiceless-a-lateral-fricative.ogg (128490b)
+[9/238] OK voiced-alveolar-nasal.ogg (28367b)
+[10/238] OK voiced-alveolar-tap-flap.ogg (27324b)
+[12/238] HTTP/429 voiceless-p-fricative: <HTTPError 429: 'Too many requests (76af2b0)'> -> retry in 1s (att 1)
+[12/238] HTTP/429 voiceless-p-fricative: <HTTPError 429: 'Too many requests (76af2b0)'> -> retry in 1s (att 2)
+[12/238] OK voiceless-p-fricative.ogg (12110b)
+[13/238] OK voiced-bilabial-approximant.ogg (28146b)
+[14/238] HTTP/429 voiceless-bl-fricative: <HTTPError 429: 'Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)'> -> retry in 600s (att 1)
+=== adaptive download start: 238 jobs, interval=3.0s ===
+[14/238] 429 voiceless-bl-fricative: Retry-After=600s, interval->6.0s
+[14/238] OK voiceless-bl-fricative.ogg (25413b) interval=6.0s
+[15/238] OK voiceless-bl-stop.ogg (24497b) interval=6.0s
+[16/238] OK voiced-bilabial-nasal.ogg (24826b) interval=6.0s
+[17/238] OK voiced-bilabial-trill.ogg (23325b) interval=6.0s
+  (success streak -> interval 3.0s)
+[18/238] OK close-mid-back-rounded.ogg (11972b) interval=3.0s
+[19/238] OK close-mid-back-unrounded.ogg (15386b) interval=3.0s
+[20/238] 429 close-mid-central-rounded: Retry-After=1s, interval->6.0s
+[20/238] 429 close-mid-central-rounded: Retry-After=1s, interval->12.0s
+[20/238] OK close-mid-central-rounded.ogg (12051b) interval=12.0s
+[21/238] OK close-mid-central-unrounded.ogg (12439b) interval=12.0s
+[22/238] OK close-mid-front-rounded.ogg (13385b) interval=12.0s
+[24/238] OK close-back-rounded.ogg (13042b) interval=12.0s
+  (success streak -> interval 6.0s)
+[25/238] OK close-back-unrounded.ogg (12050b) interval=6.0s
+[26/238] 429 close-central-rounded: Retry-After=600s, interval->12.0s
+[26/238] OK close-central-rounded.ogg (15054b) interval=12.0s
+[27/238] OK close-central-unrounded.ogg (12961b) interval=12.0s
+[28/238] OK close-front-rounded.ogg (12976b) interval=12.0s
+[30/238] OK mid-central-unrounded.ogg (10959b) interval=12.0s
+  (success streak -> interval 6.0s)
+[31/238] OK mid-back-rounded.ogg (17878b) interval=6.0s
+[32/238] OK mid-front-rounded.ogg (11246b) interval=6.0s
+[33/238] OK mid-front-unrounded.ogg (20061b) interval=6.0s
+[35/238] OK near-close-front-rounded.ogg (12849b) interval=6.0s
+[36/238] OK near-close-front-unrounded.ogg (13435b) interval=6.0s
+  (success streak -> interval 3.0s)
+[37/238] OK near-open-central-unrounded.ogg (12400b) interval=3.0s
+[38/238] OK near-open-front-unrounded.ogg (14961b) interval=3.0s
+[39/238] OK open-mid-central-rounded.ogg (16410b) interval=3.0s
+[41/238] OK open-mid-front-rounded.ogg (10930b) interval=3.0s
+[42/238] 429 open-mid-front-unrounded: Retry-After=600s, interval->6.0s
+[42/238] ERR open-mid-front-unrounded: OSError('size 19160 != expected 32155') retry (att 2)
+[42/238] ERR open-mid-front-unrounded: OSError('size 19160 != expected 32155') retry (att 3)
+[42/238] ERR open-mid-front-unrounded: OSError('size 19160 != expected 32155') retry (att 4)
+[42/238] ERR open-mid-front-unrounded: OSError('size 19160 != expected 32155') retry (att 5)
+[42/238] ERR open-mid-front-unrounded: OSError('size 19160 != expected 32155') retry (att 6)
+[42/238] ERR open-mid-front-unrounded: OSError('size 19160 != expected 32155') retry (att 7)
+[42/238] ERR open-mid-front-unrounded: OSError('size 19160 != expected 32155') retry (att 8)
+[42/238] FAIL open-mid-front-unrounded
+[43/238] OK open-back-unrounded.ogg (12732b) interval=6.0s
+[44/238] OK open-central-unrounded.ogg (17837b) interval=6.0s
+[45/238] OK open-front-rounded.ogg (13095b) interval=6.0s
+[46/238] OK open-mid-back-rounded.ogg (12084b) interval=6.0s
+  (success streak -> interval 3.0s)
+[47/238] OK open-mid-back-unrounded.ogg (11696b) interval=3.0s
+[48/238] OK open-back-rounded.ogg (11572b) interval=3.0s
+[49/238] 429 open-front-unrounded: Retry-After=1s, interval->6.0s
+[49/238] 429 open-front-unrounded: Retry-After=1s, interval->12.0s
+[49/238] OK open-front-unrounded.ogg (10966b) interval=12.0s
+[50/238] OK mid-back-unrounded.opus (38621b) interval=12.0s
+[51/238] OK voiceless-click-2.ogg (14246b) interval=12.0s
+[53/238] 429 voiceless-click-3: Retry-After=600s, interval->12.0s
+[53/238] OK voiceless-click-3.ogg (29739b) interval=12.0s
+[54/238] OK dental-ejective-affricate.ogg (83119b) interval=12.0s
+[55/238] OK voiceless-d-fricative.ogg (76963b) interval=12.0s
+[56/238] OK epiglottal-flap.oga (114029b) interval=12.0s
+  (success streak -> interval 6.0s)
+[57/238] OK voiceless-pharyngeal-epiglottal-plosive.ogg (114453b) interval=6.0s
+[58/238] OK voiced-glottal-plosive.ogg (25150b) interval=6.0s
+[59/238] OK voiced-fricative-approximant.wav (148756b) interval=6.0s
+[60/238] OK labial-velar-nasal-stop.ogg (39225b) interval=6.0s
+[61/238] OK voiced-labiodental-approximant.ogg (27298b) interval=6.0s
+  (success streak -> interval 3.0s)
+[62/238] OK voiceless-ld-fricative.ogg (128256b) interval=3.0s
+[63/238] OK voiced-labiodental-tap-flap.ogg (20917b) interval=3.0s
+[64/238] 429 voiced-labiodental-nasal: Retry-After=1s, interval->6.0s
+[64/238] 429 voiced-labiodental-nasal: Retry-After=1s, interval->12.0s
+[64/238] 429 voiced-labiodental-nasal: Retry-After=600s, interval->12.0s
+[64/238] OK voiced-labiodental-nasal.ogg (25355b) interval=12.0s
+[67/238] OK voiceless-p-stop.ogg (24302b) interval=12.0s
+[68/238] OK voiced-palatal-lateral-approximant.ogg (42683b) interval=12.0s
+[69/238] OK voiceless-p-lateral-affricate.ogg (111664b) interval=12.0s
+  (success streak -> interval 6.0s)
+[70/238] OK voiced-palatal-nasal.ogg (26436b) interval=6.0s
+[71/238] OK palato-alveolar-ejective-affricate.ogg (126983b) interval=6.0s
+[72/238] OK voiceless-pa-fricative.ogg (120570b) interval=6.0s
+[73/238] OK voiceless-click-4.ogg (22185b) interval=6.0s
+[75/238] OK voiceless-click-5.ogg (22239b) interval=6.0s
+  (success streak -> interval 3.0s)
+[76/238] OK voiceless-click-6.wav (419406b) interval=3.0s
+[77/238] OK voiced-retroflex-approximant.oga (35246b) interval=3.0s
+[78/238] OK voiceless-rf-stop.ogg (121304b) interval=3.0s
+[79/238] OK voiceless-rf-affricate.ogg (120255b) interval=3.0s
+[80/238] 429 voiceless-rf-fricative: Retry-After=1s, interval->6.0s
+[80/238] 429 voiceless-rf-fricative: Retry-After=600s, interval->12.0s
+[80/238] OK voiceless-rf-fricative.ogg (56814b) interval=12.0s
+[81/238] OK voiced-retroflex-tap-flap.ogg (23405b) interval=12.0s
+[83/238] OK voiced-retroflex-nasal.ogg (28573b) interval=12.0s
+[84/238] OK voiceless-u-affricate.ogg (107794b) interval=12.0s
+  (success streak -> interval 6.0s)
+[85/238] OK voiceless-u-fricative.ogg (125796b) interval=6.0s
+[86/238] OK voiceless-u-stop.ogg (26117b) interval=6.0s
+[88/238] OK voiced-uvular-nasal.ogg (24593b) interval=6.0s
+[89/238] OK voiced-uvular-trill.ogg (26734b) interval=6.0s
+[90/238] OK voiceless-v-affricate.ogg (119115b) interval=6.0s
+  (success streak -> interval 3.0s)
+[91/238] OK voiceless-v-fricative.ogg (110057b) interval=3.0s
+[92/238] OK voiceless-v-stop.ogg (23662b) interval=3.0s
+[93/238] OK voiced-velar-lateral-approximant.ogg (26215b) interval=3.0s
+[94/238] OK voiceless-v-lateral-affricate.ogg (109546b) interval=3.0s
+[96/238] 429 voiced: Retry-After=1s, interval->6.0s
+[96/238] 429 voiced: Retry-After=1s, interval->12.0s
+[96/238] OK voiced.ogg (25433b) interval=12.0s
+[97/238] 429 voiced-labial-velar-implosive: Retry-After=600s, interval->12.0s
+[97/238] OK voiced-labial-velar-implosive.ogg (19236b) interval=12.0s
+[98/238] OK voiced-rf-voiced.ogg (105975b) interval=12.0s
+[99/238] OK voiced-dental-nasal.ogg (28194b) interval=12.0s
+[100/238] OK voiced-a-voiced.ogg (22014b) interval=12.0s
+  (success streak -> interval 6.0s)
+[102/238] OK voiced-alveolar-lateral-tap-flap.wav (137636b) interval=6.0s
+[103/238] OK voiced-alveolar-lateral-fricative.ogg (17018b) interval=6.0s
+[104/238] OK voiced-alveolar-plosive.ogg (26213b) interval=6.0s
+[105/238] OK voiced-alveolar-sibilant-fricative.ogg (28575b) interval=6.0s
+[106/238] OK voiced-alveolar-sibilant-affricate.oga (27210b) interval=6.0s
+  (success streak -> interval 3.0s)
+[107/238] OK voiced-palatal-sibilant-affricate.ogg (31059b) interval=3.0s
+[109/238] OK voiced-bilabial-non-sibilant-affricate.wav (358460b) interval=3.0s
+[110/238] OK voiced-bilabial-tap-flap.wav (153512b) interval=3.0s
+[111/238] 429 voiced-bilabial-non-sibilant-fricative: Retry-After=1s, interval->6.0s
+[111/238] 429 voiced-bilabial-non-sibilant-fricative: Retry-After=1s, interval->12.0s
+[111/238] OK voiced-bilabial-non-sibilant-fricative.ogg (25964b) interval=12.0s
+[112/238] OK voiced-bl-voiced.ogg (18634b) interval=12.0s
+[113/238] OK voiced-bilabial-plosive.ogg (25203b) interval=12.0s
+[114/238] OK voiced-dental-non-sibilant-fricative.ogg (28539b) interval=12.0s
+  (success streak -> interval 6.0s)
+[115/238] OK voiced-dental-lateral-approximant.ogg (33841b) interval=6.0s
+[117/238] OK voiced-dental-sibilant-affricate.oga (71299b) interval=6.0s
+[118/238] OK voiced-dental-plosive.ogg (86414b) interval=6.0s
+[119/238] OK voiceless-pharyngeal-epiglottal-non-sibilant-affricate.ogg (101525b) interval=6.0s
+[120/238] OK voiced-pharyngeal-epiglottal-trill.ogg (115614b) interval=6.0s
+  (success streak -> interval 3.0s)
+[121/238] OK voiced-glottal-non-sibilant-fricative.ogg (28565b) interval=3.0s
+[123/238] 429 voiced-labiodental-non-sibilant-fricative: Retry-After=600s, interval->6.0s
+[123/238] OK voiced-labiodental-non-sibilant-fricative.ogg (32344b) interval=6.0s
+[124/238] OK voiced-fricative-approximant-2.ogg (22122b) interval=6.0s
+[125/238] OK voiced-labiodental-non-sibilant-affricate.ogg (157522b) interval=6.0s
+[126/238] OK voiced-labiodental-plosive.wav (430232b) interval=6.0s
+  (success streak -> interval 3.0s)
+[127/238] OK voiced-linguolabial-non-sibilant-fricative.wav (259350b) interval=3.0s
+[128/238] OK voiced-linguolabial-plosive.ogg (103677b) interval=3.0s
+[129/238] OK voiced-palatal-non-sibilant-affricate.ogg (121189b) interval=3.0s
+[131/238] OK voiced-p-voiced.ogg (20877b) interval=3.0s
+[132/238] OK voiced-palatal-lateral-affricate.ogg (74231b) interval=3.0s
+  (success streak -> interval 2.0s)
+[133/238] OK voiced-palatal-lateral-flap.wav (201138b) interval=2.0s
+[134/238] OK voiced-palatal-plosive.ogg (24869b) interval=2.0s
+[135/238] OK voiced-postalveolar-sibilant-affricate.ogg (17682b) interval=2.0s
+[137/238] OK voiced-pharyngeal-epiglottal-non-sibilant-fricative.ogg (22232b) interval=2.0s
+[138/238] OK voiced-postalveolar-lateral-approximant.ogg (31341b) interval=2.0s
+[139/238] 429 voiced-postalveolar-nasal: Retry-After=1s, interval->4.0s
+[139/238] OK voiced-postalveolar-nasal.ogg (60916b) interval=4.0s
+[140/238] OK voiced-postalveolar-non-sibilant-affricate.ogg (92838b) interval=4.0s
+[141/238] OK voiced-postalveolar-non-sibilant-fricative.ogg (104532b) interval=4.0s
+[142/238] OK voiced-postalveolar-trill.ogg (28722b) interval=4.0s
+  (success streak -> interval 2.0s)
+[144/238] OK voiced-retroflex-lateral-affricate.ogg (35623b) interval=2.0s
+[145/238] 429 voiced-retroflex-lateral-tap-flap: Retry-After=1s, interval->4.0s
+[145/238] OK voiced-retroflex-lateral-tap-flap.wav (55374b) interval=4.0s
+[146/238] OK voiced-retroflex-lateral-fricative.wav (174678b) interval=4.0s
+[147/238] OK voiced-retroflex-non-sibilant-fricative.ogg (39235b) interval=4.0s
+[148/238] OK voiced-retroflex-sibilant-fricative.ogg (128395b) interval=4.0s
+  (success streak -> interval 2.0s)
+[149/238] OK voiced-retroflex-plosive.oga (25408b) interval=2.0s
+[151/238] OK voiced-uvular-non-sibilant-affricate.ogg (69560b) interval=2.0s
+[152/238] OK voiced-uvular-non-sibilant-fricative.ogg (25242b) interval=2.0s
+[153/238] OK voiced-u-voiced.ogg (21786b) interval=2.0s
+[154/238] OK voiced-uvular-plosive.oga (22500b) interval=2.0s
+[155/238] 429 voiced-uvular-tap-flap: Retry-After=1s, interval->4.0s
+[155/238] OK voiced-uvular-tap-flap.wav (148220b) interval=4.0s
+[156/238] OK voiced-velar-non-sibilant-affricate.ogg (117365b) interval=4.0s
+[158/238] OK voiced-velar-non-sibilant-fricative.ogg (25045b) interval=4.0s
+[159/238] OK voiced-v-voiced.ogg (20386b) interval=4.0s
+  (success streak -> interval 2.0s)
+[160/238] OK voiced-velar-lateral-affricate.ogg (120268b) interval=2.0s
+[161/238] 429 voiced-velar-lateral-fricative: Retry-After=1s, interval->4.0s
+[161/238] OK voiced-velar-lateral-fricative.ogg (31875b) interval=4.0s
+[162/238] OK voiced-velar-plosive.ogg (23476b) interval=4.0s
+[163/238] OK voiceless-a-voiceless.ogg (16888b) interval=4.0s
+[164/238] OK voiceless-bl-voiceless.ogg (20014b) interval=4.0s
+[165/238] 429 voiceless-labial-velar-implosive: Retry-After=1s, interval->8.0s
+[165/238] 429 voiceless-labial-velar-implosive: Retry-After=1s, interval->12.0s
+[165/238] 429 voiceless-labial-velar-implosive: Retry-After=600s, interval->12.0s
+[165/238] OK voiceless-labial-velar-implosive.ogg (18238b) interval=12.0s
+[166/238] OK voiceless-voiceless.ogg (22327b) interval=12.0s
+[167/238] OK voiceless-u-voiceless.ogg (21842b) interval=12.0s
+[168/238] OK voiceless-v-voiceless.ogg (21178b) interval=12.0s
+  (success streak -> interval 6.0s)
+[169/238] OK voiceless-alveolar-nasal.ogg (51779b) interval=6.0s
+[170/238] OK voiceless-bilabial-nasal.ogg (49913b) interval=6.0s
+[173/238] OK voiceless-alveolar-lateral-tap-flap.wav (195846b) interval=6.0s
+[174/238] OK voiceless-alveolar-lateral-fricative.ogg (19047b) interval=6.0s
+[175/238] OK voiceless-alveolar-plosive.ogg (27066b) interval=6.0s
+  (success streak -> interval 3.0s)
+[176/238] OK voiceless-alveolar-sibilant-fricative.ogg (132330b) interval=3.0s
+[177/238] OK voiceless-alveolar-sibilant-affricate.oga (11646b) interval=3.0s
+[179/238] OK voiceless-alveolar-trill.ogg (32146b) interval=3.0s
+[180/238] OK voiceless-palatal-sibilant-affricate.ogg (29254b) interval=3.0s
+[181/238] OK voiceless-palatal-sibilant-fricative.ogg (26146b) interval=3.0s
+  (success streak -> interval 2.0s)
+[182/238] OK voiceless-bilabial-non-sibilant-affricate.ogg (29827b) interval=2.0s
+[183/238] OK voiceless-bilabial-non-sibilant-fricative.ogg (26911b) interval=2.0s
+[184/238] OK voiceless-bilabial-plosive.ogg (20166b) interval=2.0s
+[185/238] 429 voiceless-bilabial-trill: Retry-After=600s, interval->4.0s
+[185/238] OK voiceless-bilabial-trill.ogg (42185b) interval=4.0s
+[187/238] OK voiceless-dental-non-sibilant-affricate.oga (120384b) interval=4.0s
+[188/238] OK voiceless-dental-sibilant-affricate.oga (69307b) interval=4.0s
+[189/238] OK voiceless-dental-sibilant-fricative.ogg (53377b) interval=4.0s
+  (success streak -> interval 2.0s)
+[190/238] OK voiceless-dental-plosive.ogg (88414b) interval=2.0s
+[191/238] OK voiceless.ogg (114535b) interval=2.0s
+[193/238] OK voiceless-pharyngeal-epiglottal-trill.ogg (157007b) interval=2.0s
+[194/238] OK voiceless-glottal-non-sibilant-affricate.ogg (29749b) interval=2.0s
+[195/238] OK voiceless-glottal-non-sibilant-fricative.ogg (25573b) interval=2.0s
+[196/238] OK voiceless-labial-alveolar-plosive.ogg (47140b) interval=2.0s
+[197/238] 429 voiceless-labial-velar-plosive: Retry-After=1s, interval->4.0s
+[197/238] OK voiceless-labial-velar-plosive.ogg (31435b) interval=4.0s
+[198/238] OK voiceless-labial-uvular-plosive.ogg (15773b) interval=4.0s
+[199/238] OK voiceless-labiodental-non-sibilant-fricative.ogg (34531b) interval=4.0s
+[200/238] OK voiceless-fricative-approximant.ogg (25431b) interval=4.0s
+[201/238] 429 voiceless-labiodental-non-sibilant-affricate: Retry-After=1s, interval->8.0s
+[201/238] 429 voiceless-labiodental-non-sibilant-affricate: Retry-After=1s, interval->12.0s
+[201/238] OK voiceless-labiodental-non-sibilant-affricate.ogg (128814b) interval=12.0s
+[202/238] OK voiceless-labiodental-nasal.ogg (28825b) interval=12.0s
+[203/238] OK voiceless-labiodental-plosive.ogg (22425b) interval=12.0s
+[205/238] OK voiceless-linguolabial-plosive.ogg (89082b) interval=12.0s
+  (success streak -> interval 6.0s)
+[206/238] OK voiceless-palatal-non-sibilant-affricate.ogg (111884b) interval=6.0s
+[207/238] OK voiceless-palatal-non-sibilant-fricative.ogg (33519b) interval=6.0s
+[208/238] OK voiceless-voiceless-2.ogg (23682b) interval=6.0s
+[209/238] OK voiceless-palatal-lateral-affricate.ogg (118343b) interval=6.0s
+[211/238] OK voiceless-palatal-nasal.ogg (15476b) interval=6.0s
+  (success streak -> interval 3.0s)
+[212/238] OK voiceless-palatal-plosive.ogg (23492b) interval=3.0s
+[213/238] OK voiceless-postalveolar-sibilant-affricate.ogg (25603b) interval=3.0s
+[215/238] OK voiceless-pharyngeal-epiglottal-non-sibilant-fricative.ogg (25991b) interval=3.0s
+[216/238] OK voiceless-postalveolar-non-sibilant-affricate.ogg (108293b) interval=3.0s
+[217/238] OK voiceless-postalveolar-non-sibilant-fricative.ogg (99305b) interval=3.0s
+  (success streak -> interval 2.0s)
+[218/238] OK voiceless-retroflex-sibilant-affricate.ogg (29303b) interval=2.0s
+[219/238] OK voiceless-retroflex-lateral-affricate.ogg (17169b) interval=2.0s
+[220/238] OK voiceless-retroflex-lateral-tap-flap.wav (217014b) interval=2.0s
+[222/238] 429 voiceless-retroflex-nasal: Retry-After=600s, interval->4.0s
+[222/238] OK voiceless-retroflex-nasal.wav (238182b) interval=4.0s
+[223/238] OK voiceless-retroflex-non-sibilant-fricative.ogg (33725b) interval=4.0s
+[224/238] OK voiceless-retroflex-sibilant-fricative.ogg (123097b) interval=4.0s
+[225/238] OK voiceless-retroflex-plosive.oga (21882b) interval=4.0s
+  (success streak -> interval 2.0s)
+[226/238] OK voiceless-retroflex-trill.ogg (9357b) interval=2.0s
+[227/238] OK voiceless-uvular-non-sibilant-affricate.ogg (23306b) interval=2.0s
+[229/238] OK voiceless-uvular-nasal.ogg (22958b) interval=2.0s
+[230/238] OK voiceless-uvular-plosive.ogg (23098b) interval=2.0s
+[231/238] 429 voiceless-uvular-trill: Retry-After=1s, interval->4.0s
+[231/238] OK voiceless-uvular-trill.ogg (189741b) interval=4.0s
+[232/238] OK voiceless-velar-non-sibilant-affricate.ogg (125707b) interval=4.0s
+[233/238] OK voiceless-velar-non-sibilant-fricative.ogg (24957b) interval=4.0s
+[234/238] OK voiceless-velar-lateral-affricate.ogg (125331b) interval=4.0s
+  (success streak -> interval 2.0s)
+[236/238] OK voiceless-velar-nasal.wav (316220b) interval=2.0s
+[237/238] OK voiceless-velar-plosive.ogg (25409b) interval=2.0s
+[238/238] OK voiced-palatal-lateral-fricative-2.opus (88159b) interval=2.0s
+=== DONE ok=193 skip=44 fail=1 fails=['open-mid-front-unrounded'] ===

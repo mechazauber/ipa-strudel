@@ -1,0 +1,1192 @@
+[
+ {
+  "symbol": "ɹ",
+  "peak": 39,
+  "err": null
+ },
+ {
+  "symbol": "tsʼ",
+  "peak": 83,
+  "err": null
+ },
+ {
+  "symbol": "sʼ",
+  "peak": 88,
+  "err": null
+ },
+ {
+  "symbol": "tʼ",
+  "peak": 112,
+  "err": null
+ },
+ {
+  "symbol": "l",
+  "peak": 123,
+  "err": null
+ },
+ {
+  "symbol": "kǁ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "tɬʼ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ɬʼ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "n",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ɾ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "r",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ɕʼ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "β̞",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "ɸʼ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "pʼ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "m",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ʙ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "kʘ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "˷",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"<\", \"[\", \"^\", \"{\", a letter, a number, \"-\", \"#\", \".\", \"^\", \"_\", or"
+ },
+ {
+  "symbol": "kǀ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "tθʼ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "θʼ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ʡ̆",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "ʡ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ʔ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ɥ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ŋm",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ʋ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "fʼ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ⱱ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ɱ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "n̼",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "j",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "cʼ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ʎ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "c𝼆ʼ",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "ɲ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "tʃʼ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ʃʼ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "kǂ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ɹ̠",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "kǃ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "k𝼊",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "ɻ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ʈʼ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "tʂʼ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ʂʼ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ɽ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ɭ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ɳ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "qχʼ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "χʼ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "qʼ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ʟ̠",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "ɴ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ʀ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "kxʼ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "xʼ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "kʼ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ʟ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "k𝼄ʼ",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "ŋ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ɫ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ɡɓ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ᶑ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "n̪",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "ɗ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "dɮ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ɺ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ɮ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "d",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "z",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "dz",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "dʑ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ʑ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "bβ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ⱱ̟",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "β",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ɓ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "b",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ð",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "l̪",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "d̪ð",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "d̪z̪",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "d̪",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "ʡʢ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ʢ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ɦ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ɡb",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "v",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "w",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "b̪v",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "b̪",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "ð̼",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "d̼",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "ɟʝ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ʝ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ʄ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ɟʎ̝",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "ʎ̆",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "ɟ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "d̠ʒ",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "ʒ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ʕ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "l̠",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "n̠",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "d̠ɹ̠˔",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "ɹ̠˔",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "r̠",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "dʐ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "d𝼅",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "𝼈",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"<\", \"[\", \"^\", \"{\", a letter, a number, \"-\", \"#\", \".\", \"^\", \"_\", or"
+ },
+ {
+  "symbol": "𝼅",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"<\", \"[\", \"^\", \"{\", a letter, a number, \"-\", \"#\", \".\", \"^\", \"_\", or"
+ },
+ {
+  "symbol": "ɻ˔",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "ʐ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ɖ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ɽr",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ɢʁ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ʁ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ʛ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ɢ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ɢ̆",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "ɡɣ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ɰ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ɣ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ɠ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ɡʟ̝",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "ʟ̝",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "ɡ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ɗ̥",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "ɓ̥",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "kɓ̥",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "ᶑ̥",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "ʛ̥",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "ɠ̊",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "n̥",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "m̥",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "tɬ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "l̥",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "ɺ̥",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "ɬ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "t",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "s",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ts",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ɾ̥",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "r̥",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "tɕ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ɕ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "pɸ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ɸ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "p",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ʙ̥",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "θ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "t̪θ",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "t̪s̪",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "s̪",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "t̪",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "ɧ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ʡʜ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ʜ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ʔh",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "h",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "tp",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "kp",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "qp",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "f",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ʍ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "p̪f",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "ɱ̊",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "p̪",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "θ̼",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "t̼",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "cç",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ç",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ʄ̥",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "c𝼆",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "𝼆",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"<\", \"[\", \"^\", \"{\", a letter, a number, \"-\", \"#\", \".\", \"^\", \"_\", or"
+ },
+ {
+  "symbol": "ɲ̊",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "c",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "t̠ʃ",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "ʃ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ħ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "t̠ɹ̠̊˔",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "ɹ̠̊˔",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "tʂ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "tꞎ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "𝼈̊",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"<\", \"[\", \"^\", \"{\", a letter, a number, \"-\", \"#\", \".\", \"^\", \"_\", or"
+ },
+ {
+  "symbol": "ꞎ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ɳ̊",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "ɻ̊˔",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "ʂ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ʈ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ɽ̊r̥",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "qχ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "χ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ɴ̥",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "q",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ʀ̥",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "kx",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "x",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "k𝼄",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "𝼄",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"<\", \"[\", \"^\", \"{\", a letter, a number, \"-\", \"#\", \".\", \"^\", \"_\", or"
+ },
+ {
+  "symbol": "ŋ̊",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "k",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ʎ̝",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "o",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ɤ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ɵ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ɘ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ø",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "e",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "u",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ɯ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ʉ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ɨ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "y",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "i",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ə",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "o̞",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "ø̞",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "e̞",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ },
+ {
+  "symbol": "ʊ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ʏ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ɪ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ɐ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "æ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ɞ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ɜ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "œ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ɛ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ɑ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ä",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ɶ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ɔ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ʌ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ɒ",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "a",
+  "peak": 128,
+  "err": null
+ },
+ {
+  "symbol": "ɤ̞",
+  "peak": 128,
+  "err": "[eval] error: [mini] parse error at line 1: Expected \"!\", \"(\", \"*\", \",\", \".\", \"..\", \"/\", \":\", \"<\", \"?\", \"[\", \"{\", \"|\", ["
+ }
+]

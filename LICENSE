@@ -1,0 +1,13 @@
+IPA Strudel Sound Library — licensing notice
+================================================
+
+AUDIO (samples/ — 238 recordings)
+  Each recording originates from the Wikipedia IPA charts via Wikimedia Commons
+  and keeps its own per-file license — see ATTRIBUTIONS.md for the full list:
+  CC BY-SA 3.0 (148), CC BY-SA 4.0 (53), CC0 (28), public domain (5),
+  CC BY 4.0 (2), CC BY 2.5 (1), CC BY 3.0 (1).
+  CC BY-SA files require attribution and share-alike for the recordings themselves.
+
+EVERYTHING ELSE (maps, metadata, docs, scripts, verification harness)
+  Dedicated to the public domain under CC0 1.0 —
+  https://creativecommons.org/publicdomain/zero/1.0/
