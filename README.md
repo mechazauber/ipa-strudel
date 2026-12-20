@@ -59,6 +59,7 @@ The full symbol → name mapping is in [`sounds.json`](sounds.json) (`symbol`, `
 | `ATTRIBUTIONS.md` | per-file credits — **required** for the CC BY-SA files |
 | `audition.html` | browser audition table (mp3 streams, filter box, click-to-copy names) |
 | `verify/verify_full.mjs` | headless-Chrome verification (decode ×238, parse, batched+spot playback, CORS) |
+| `verify/verify_github.mjs` | verifies the hosted pack via `samples('github:mechazauber/ipa-strudel')` |
 | `verify/audio_audit.mjs`, `verify/amplitude_audit.mjs` | per-symbol parse/play audit + amplitude audit |
 | `_meta/` | build provenance (extraction records, job list) |
 
@@ -194,6 +195,8 @@ CC0 (28), public domain (5), CC BY 4.0 (2), CC BY 2.5 (1), CC BY 3.0 (1).
 - ✅ playback: 6 batches of 40 names → master-bus peaks 104–128; 13 spot sounds (incl. both
   `.opus`, ejectives, implosives, clicks) → peaks 70–128, all audible
 - ✅ CORS: `upload.wikimedia.org` fetches return HTTP 200 cross-origin (paste-ready map viable)
+- ✅ hosted: `samples('github:mechazauber/ipa-strudel')` resolves from this repo and symbol-only,
+  slug-only and mixed patterns all play (master-bus peak 128) — `verify/verify_github.mjs`
 - ⚠️ mini-notation parser rejects combining diacritics in tokens — hence the 77 ASCII names
 
 ## Notes
